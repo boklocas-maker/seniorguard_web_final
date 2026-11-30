@@ -1,0 +1,9 @@
+.carregando {
+    align-items: center;
+    background-color: var(--cor-terciaria-fundo);
+    color: var(--cor-primaria-base);
+    display: flex;
+    font-size: var(--tamanho-base2);
+    justify-content: center;
+    min-height: 100vh;
+}
